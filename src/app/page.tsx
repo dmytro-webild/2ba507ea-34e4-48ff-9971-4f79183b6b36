@@ -104,7 +104,7 @@ export default function LandingPage() {
           href: "#portfolio",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/modern-floating-ui-dashboard-cards-with--1775522622424-d7f51574.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/modern-floating-ui-dashboard-cards-with--1775522622424-d7f51574.png?_wi=1"
       avatars={[
         {
           src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522639332-b0615879.png",
@@ -151,7 +151,7 @@ export default function LandingPage() {
           description: "Optimized speed for better retention.",
         },
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/a-professional-digital-agency-workspace--1775522623460-94efff10.png"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/a-professional-digital-agency-workspace--1775522623460-94efff10.png?_wi=1"
       mediaAnimation="slide-up"
     />
   </div>
@@ -166,36 +166,36 @@ export default function LandingPage() {
           title: "Web Design",
           description: "Clean, modern and professional websites tailored to your brand identity.",
           phoneOne: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/sleek-web-design-mockup-on-a-macbook-pro-1775522623853-bed6b380.png",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/sleek-web-design-mockup-on-a-macbook-pro-1775522623853-bed6b380.png?_wi=1",
           },
           phoneTwo: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/sleek-web-design-mockup-on-a-macbook-pro-1775522623853-bed6b380.png",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/sleek-web-design-mockup-on-a-macbook-pro-1775522623853-bed6b380.png?_wi=2",
           },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/modern-floating-ui-dashboard-cards-with--1775522622424-d7f51574.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/modern-floating-ui-dashboard-cards-with--1775522622424-d7f51574.png?_wi=2",
           imageAlt: "Modern floating UI dashboard cards with vibrant blue and purple neon glow on a dark background, high",
         },
         {
           title: "Website Development",
           description: "Fast, responsive and optimized code for a seamless experience.",
           phoneOne: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/mobile-app-ui-design-showcase-on-high-en-1775522624551-9b1ad044.png",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/mobile-app-ui-design-showcase-on-high-en-1775522624551-9b1ad044.png?_wi=1",
           },
           phoneTwo: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/mobile-app-ui-design-showcase-on-high-en-1775522624551-9b1ad044.png",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/mobile-app-ui-design-showcase-on-high-en-1775522624551-9b1ad044.png?_wi=2",
           },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/a-professional-digital-agency-workspace--1775522623460-94efff10.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/a-professional-digital-agency-workspace--1775522623460-94efff10.png?_wi=2",
           imageAlt: "A professional digital agency workspace, minimalist, dark mode, cinematic lighting.",
         },
         {
           title: "Conversion Optimization",
           description: "Proven strategies to turn visitors into loyal customers.",
           phoneOne: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/e-commerce-platform-ui-design-on-desktop-1775522621821-8dcc8aa4.png",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/e-commerce-platform-ui-design-on-desktop-1775522621821-8dcc8aa4.png?_wi=1",
           },
           phoneTwo: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/e-commerce-platform-ui-design-on-desktop-1775522621821-8dcc8aa4.png",
+            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/e-commerce-platform-ui-design-on-desktop-1775522621821-8dcc8aa4.png?_wi=2",
           },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/sleek-web-design-mockup-on-a-macbook-pro-1775522623853-bed6b380.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/sleek-web-design-mockup-on-a-macbook-pro-1775522623853-bed6b380.png?_wi=3",
           imageAlt: "Sleek web design mockup on a MacBook Pro screen, modern UI.",
         },
       ]}
@@ -219,7 +219,7 @@ export default function LandingPage() {
           price: "Featured",
           rating: 5,
           reviewCount: "100+",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/sleek-web-design-mockup-on-a-macbook-pro-1775522623853-bed6b380.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/sleek-web-design-mockup-on-a-macbook-pro-1775522623853-bed6b380.png?_wi=4",
         },
         {
           id: "2",
@@ -228,7 +228,7 @@ export default function LandingPage() {
           price: "Featured",
           rating: 5,
           reviewCount: "100+",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/mobile-app-ui-design-showcase-on-high-en-1775522624551-9b1ad044.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/mobile-app-ui-design-showcase-on-high-en-1775522624551-9b1ad044.png?_wi=3",
         },
         {
           id: "3",
@@ -237,7 +237,7 @@ export default function LandingPage() {
           price: "Featured",
           rating: 5,
           reviewCount: "100+",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/e-commerce-platform-ui-design-on-desktop-1775522621821-8dcc8aa4.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/e-commerce-platform-ui-design-on-desktop-1775522621821-8dcc8aa4.png?_wi=3",
         },
         {
           id: "4",
@@ -246,7 +246,7 @@ export default function LandingPage() {
           price: "Featured",
           rating: 5,
           reviewCount: "100+",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/sleek-web-design-mockup-on-a-macbook-pro-1775522623853-bed6b380.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/sleek-web-design-mockup-on-a-macbook-pro-1775522623853-bed6b380.png?_wi=5",
         },
         {
           id: "5",
@@ -255,7 +255,7 @@ export default function LandingPage() {
           price: "Featured",
           rating: 5,
           reviewCount: "100+",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/mobile-app-ui-design-showcase-on-high-en-1775522624551-9b1ad044.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/mobile-app-ui-design-showcase-on-high-en-1775522624551-9b1ad044.png?_wi=4",
         },
         {
           id: "6",
@@ -264,7 +264,7 @@ export default function LandingPage() {
           price: "Featured",
           rating: 5,
           reviewCount: "100+",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/e-commerce-platform-ui-design-on-desktop-1775522621821-8dcc8aa4.png",
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/e-commerce-platform-ui-design-on-desktop-1775522621821-8dcc8aa4.png?_wi=4",
         },
       ]}
       title="Our Work"
