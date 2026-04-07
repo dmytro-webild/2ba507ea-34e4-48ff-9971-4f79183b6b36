@@ -29,25 +29,15 @@ export default function LandingPage() {
       <NavbarStyleFullscreen
       navItems={[
         {
-          name: "Home",
-          id: "#hero",
-        },
+          name: "Home",          id: "#hero"},
         {
-          name: "About",
-          id: "#about",
-        },
+          name: "About",          id: "#about"},
         {
-          name: "Services",
-          id: "#services",
-        },
+          name: "Services",          id: "#services"},
         {
-          name: "Work",
-          id: "#portfolio",
-        },
+          name: "Work",          id: "#portfolio"},
         {
-          name: "Contact",
-          id: "#contact",
-        },
+          name: "Contact",          id: "#contact"},
       ]}
       brandName="KreativKlick"
     />
@@ -59,73 +49,39 @@ export default function LandingPage() {
       description="Modern websites. Better design. More customers."
       testimonials={[
         {
-          name: "Sarah J.",
-          handle: "@sarah_j",
-          testimonial: "KreativKlick doubled our online lead volume in just two months. Unmatched design.",
-          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522639332-b0615879.png",
-        },
+          name: "Sarah J.",          handle: "@sarah_j",          testimonial: "KreativKlick doubled our online lead volume in just two months. Unmatched design.",          rating: 5,
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522639332-b0615879.png"},
         {
-          name: "Mark D.",
-          handle: "@mark_d",
-          testimonial: "The best design agency I've worked with. Professional, fast, and results-driven.",
-          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522648204-4725d8a2.png",
-        },
+          name: "Mark D.",          handle: "@mark_d",          testimonial: "The best design agency I've worked with. Professional, fast, and results-driven.",          rating: 5,
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522648204-4725d8a2.png"},
         {
-          name: "Elena R.",
-          handle: "@elena_r",
-          testimonial: "Finally, an agency that understands conversion as well as they understand aesthetics.",
-          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522656387-c4345a19.png",
-        },
+          name: "Elena R.",          handle: "@elena_r",          testimonial: "Finally, an agency that understands conversion as well as they understand aesthetics.",          rating: 5,
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522656387-c4345a19.png"},
         {
-          name: "Thomas K.",
-          handle: "@thomas_k",
-          testimonial: "The website they built for us looks incredibly modern and performs even better.",
-          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522664031-d4203190.png",
-        },
+          name: "Thomas K.",          handle: "@thomas_k",          testimonial: "The website they built for us looks incredibly modern and performs even better.",          rating: 5,
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522664031-d4203190.png"},
         {
-          name: "Laura B.",
-          handle: "@laura_b",
-          testimonial: "Simply top-notch work. Every pixel feels intentional and high-end.",
-          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522672512-5ff32bdb.png",
-        },
+          name: "Laura B.",          handle: "@laura_b",          testimonial: "Simply top-notch work. Every pixel feels intentional and high-end.",          rating: 5,
+          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522672512-5ff32bdb.png"},
       ]}
       buttons={[
         {
-          text: "Start your project",
-          href: "#contact",
-        },
+          text: "Start your project",          href: "#contact"},
         {
-          text: "View our work",
-          href: "#portfolio",
-        },
+          text: "View our work",          href: "#portfolio"},
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/modern-floating-ui-dashboard-cards-with--1775522622424-d7f51574.png?_wi=1"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/modern-floating-ui-dashboard-cards-with--1775522622424-d7f51574.png"
       avatars={[
         {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522639332-b0615879.png",
-          alt: "Sarah J.",
-        },
+          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522639332-b0615879.png",          alt: "Sarah J."},
         {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522648204-4725d8a2.png",
-          alt: "Mark D.",
-        },
+          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522648204-4725d8a2.png",          alt: "Mark D."},
         {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522656387-c4345a19.png",
-          alt: "Elena R.",
-        },
+          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522656387-c4345a19.png",          alt: "Elena R."},
         {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522664031-d4203190.png",
-          alt: "Thomas K.",
-        },
+          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522664031-d4203190.png",          alt: "Thomas K."},
         {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522672512-5ff32bdb.png",
-          alt: "Laura B.",
-        },
+          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522672512-5ff32bdb.png",          alt: "Laura B."},
       ]}
       avatarText="Trusted by 100+ growing brands"
     />
@@ -139,19 +95,13 @@ export default function LandingPage() {
       description="We are KreativKlick – a modern web design agency focused on building websites that don’t just look good, but actually generate customers. We combine clean design, smart structure and conversion-focused thinking."
       bulletPoints={[
         {
-          title: "Conversion Focused",
-          description: "Every element is designed to drive user action.",
-        },
+          title: "Conversion Focused",          description: "Every element is designed to drive user action."},
         {
-          title: "Modern Aesthetics",
-          description: "High-end design that builds authority.",
-        },
+          title: "Modern Aesthetics",          description: "High-end design that builds authority."},
         {
-          title: "High Performance",
-          description: "Optimized speed for better retention.",
-        },
+          title: "High Performance",          description: "Optimized speed for better retention."},
       ]}
-      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/a-professional-digital-agency-workspace--1775522623460-94efff10.png?_wi=1"
+      imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/a-professional-digital-agency-workspace--1775522623460-94efff10.png"
       mediaAnimation="slide-up"
     />
   </div>
@@ -163,40 +113,16 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          title: "Web Design",
-          description: "Clean, modern and professional websites tailored to your brand identity.",
-          phoneOne: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/sleek-web-design-mockup-on-a-macbook-pro-1775522623853-bed6b380.png?_wi=1",
-          },
-          phoneTwo: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/sleek-web-design-mockup-on-a-macbook-pro-1775522623853-bed6b380.png?_wi=2",
-          },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/modern-floating-ui-dashboard-cards-with--1775522622424-d7f51574.png?_wi=2",
-          imageAlt: "Modern floating UI dashboard cards with vibrant blue and purple neon glow on a dark background, high",
+          title: "Web Design",          description: "Clean, modern and professional websites tailored to your brand identity.",          phoneOne: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/sleek-web-design-mockup-on-a-macbook-pro-1775522623853-bed6b380.png" },
+          phoneTwo: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/sleek-web-design-mockup-on-a-macbook-pro-1775522623853-bed6b380.png" },
         },
         {
-          title: "Website Development",
-          description: "Fast, responsive and optimized code for a seamless experience.",
-          phoneOne: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/mobile-app-ui-design-showcase-on-high-en-1775522624551-9b1ad044.png?_wi=1",
-          },
-          phoneTwo: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/mobile-app-ui-design-showcase-on-high-en-1775522624551-9b1ad044.png?_wi=2",
-          },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/a-professional-digital-agency-workspace--1775522623460-94efff10.png?_wi=2",
-          imageAlt: "A professional digital agency workspace, minimalist, dark mode, cinematic lighting.",
+          title: "Website Development",          description: "Fast, responsive and optimized code for a seamless experience.",          phoneOne: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/mobile-app-ui-design-showcase-on-high-en-1775522624551-9b1ad044.png" },
+          phoneTwo: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/mobile-app-ui-design-showcase-on-high-en-1775522624551-9b1ad044.png" },
         },
         {
-          title: "Conversion Optimization",
-          description: "Proven strategies to turn visitors into loyal customers.",
-          phoneOne: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/e-commerce-platform-ui-design-on-desktop-1775522621821-8dcc8aa4.png?_wi=1",
-          },
-          phoneTwo: {
-            imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/e-commerce-platform-ui-design-on-desktop-1775522621821-8dcc8aa4.png?_wi=2",
-          },
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/sleek-web-design-mockup-on-a-macbook-pro-1775522623853-bed6b380.png?_wi=3",
-          imageAlt: "Sleek web design mockup on a MacBook Pro screen, modern UI.",
+          title: "Conversion Optimization",          description: "Proven strategies to turn visitors into loyal customers.",          phoneOne: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/e-commerce-platform-ui-design-on-desktop-1775522621821-8dcc8aa4.png" },
+          phoneTwo: { imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/e-commerce-platform-ui-design-on-desktop-1775522621821-8dcc8aa4.png" },
         },
       ]}
       showStepNumbers={true}
@@ -213,59 +139,23 @@ export default function LandingPage() {
       useInvertedBackground={false}
       products={[
         {
-          id: "1",
-          brand: "Agency",
-          name: "Modern SaaS Platform",
-          price: "Featured",
-          rating: 5,
-          reviewCount: "100+",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/sleek-web-design-mockup-on-a-macbook-pro-1775522623853-bed6b380.png?_wi=4",
-        },
+          id: "1",          brand: "Agency",          name: "Modern SaaS Platform",          price: "Featured",          rating: 5,
+          reviewCount: "100+",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/sleek-web-design-mockup-on-a-macbook-pro-1775522623853-bed6b380.png"},
         {
-          id: "2",
-          brand: "Tech",
-          name: "Creative Portfolio",
-          price: "Featured",
-          rating: 5,
-          reviewCount: "100+",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/mobile-app-ui-design-showcase-on-high-en-1775522624551-9b1ad044.png?_wi=3",
-        },
+          id: "2",          brand: "Tech",          name: "Creative Portfolio",          price: "Featured",          rating: 5,
+          reviewCount: "100+",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/mobile-app-ui-design-showcase-on-high-en-1775522624551-9b1ad044.png"},
         {
-          id: "3",
-          brand: "Commerce",
-          name: "Global Retail Store",
-          price: "Featured",
-          rating: 5,
-          reviewCount: "100+",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/e-commerce-platform-ui-design-on-desktop-1775522621821-8dcc8aa4.png?_wi=3",
-        },
+          id: "3",          brand: "Commerce",          name: "Global Retail Store",          price: "Featured",          rating: 5,
+          reviewCount: "100+",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/e-commerce-platform-ui-design-on-desktop-1775522621821-8dcc8aa4.png"},
         {
-          id: "4",
-          brand: "Finance",
-          name: "Fintech UI Design",
-          price: "Featured",
-          rating: 5,
-          reviewCount: "100+",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/sleek-web-design-mockup-on-a-macbook-pro-1775522623853-bed6b380.png?_wi=5",
-        },
+          id: "4",          brand: "Finance",          name: "Fintech UI Design",          price: "Featured",          rating: 5,
+          reviewCount: "100+",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/sleek-web-design-mockup-on-a-macbook-pro-1775522623853-bed6b380.png"},
         {
-          id: "5",
-          brand: "Startup",
-          name: "Mobile First App",
-          price: "Featured",
-          rating: 5,
-          reviewCount: "100+",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/mobile-app-ui-design-showcase-on-high-en-1775522624551-9b1ad044.png?_wi=4",
-        },
+          id: "5",          brand: "Startup",          name: "Mobile First App",          price: "Featured",          rating: 5,
+          reviewCount: "100+",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/mobile-app-ui-design-showcase-on-high-en-1775522624551-9b1ad044.png"},
         {
-          id: "6",
-          brand: "Design",
-          name: "Luxury Architecture Site",
-          price: "Featured",
-          rating: 5,
-          reviewCount: "100+",
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/e-commerce-platform-ui-design-on-desktop-1775522621821-8dcc8aa4.png?_wi=4",
-        },
+          id: "6",          brand: "Design",          name: "Luxury Architecture Site",          price: "Featured",          rating: 5,
+          reviewCount: "100+",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/e-commerce-platform-ui-design-on-desktop-1775522621821-8dcc8aa4.png"},
       ]}
       title="Our Work"
       description="Explore some of our recent high-end projects."
@@ -275,21 +165,15 @@ export default function LandingPage() {
   <div id="cta" data-section="cta">
       <ContactCTA
       useInvertedBackground={false}
-      background={{
-        variant: "sparkles-gradient",
-      }}
+      background={{ variant: "sparkles-gradient" }}
       tag="Get Started"
       title="Ready for more customers?"
       description="We’ll show you for free how your new website could look."
       buttons={[
         {
-          text: "Get a free preview",
-          href: "#contact",
-        },
+          text: "Get a free preview",          href: "#contact"},
         {
-          text: "Contact us",
-          href: "#contact",
-        },
+          text: "Contact us",          href: "#contact"},
       ]}
     />
   </div>
@@ -297,16 +181,13 @@ export default function LandingPage() {
   <div id="contact" data-section="contact">
       <ContactCTA
       useInvertedBackground={false}
-      background={{
-        variant: "plain",
-      }}
+      background={{ variant: "plain" }}
       tag="Let's talk"
       title="Contact KreativKlick"
       description="Phone: +49 175 2895869 | Email: p.kueffmann@icloud.com"
       buttons={[
         {
-          text: "Send Message",
-          onClick: "console.log('Sending...')",
+          text: "Send Message",          onClick: () => console.log('Sending...'),
         },
       ]}
     />
@@ -316,33 +197,21 @@ export default function LandingPage() {
       <FooterSimple
       columns={[
         {
-          title: "KreativKlick",
-          items: [
+          title: "KreativKlick",          items: [
             {
-              label: "About",
-              href: "#about",
-            },
+              label: "About",              href: "#about"},
             {
-              label: "Services",
-              href: "#services",
-            },
+              label: "Services",              href: "#services"},
             {
-              label: "Work",
-              href: "#portfolio",
-            },
+              label: "Work",              href: "#portfolio"},
           ],
         },
         {
-          title: "Legal",
-          items: [
+          title: "Legal",          items: [
             {
-              label: "Impressum",
-              href: "#",
-            },
+              label: "Impressum",              href: "#"},
             {
-              label: "Datenschutz",
-              href: "#",
-            },
+              label: "Datenschutz",              href: "#"},
           ],
         },
       ]}
