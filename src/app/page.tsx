@@ -7,7 +7,6 @@ import FeatureCardNine from '@/components/sections/feature/FeatureCardNine';
 import FooterSimple from '@/components/sections/footer/FooterSimple';
 import HeroOverlayTestimonial from '@/components/sections/hero/HeroOverlayTestimonial';
 import NavbarStyleFullscreen from '@/components/navbar/NavbarStyleFullscreen/NavbarStyleFullscreen';
-import ProductCardTwo from '@/components/sections/product/ProductCardTwo';
 import SplitAbout from '@/components/sections/about/SplitAbout';
 
 export default function LandingPage() {
@@ -34,8 +33,6 @@ export default function LandingPage() {
           name: "About",          id: "#about"},
         {
           name: "Services",          id: "#services"},
-        {
-          name: "Work",          id: "#portfolio"},
         {
           name: "Contact",          id: "#contact"},
       ]}
@@ -67,8 +64,6 @@ export default function LandingPage() {
       buttons={[
         {
           text: "Start your project",          href: "#contact"},
-        {
-          text: "View our work",          href: "#portfolio"},
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/modern-floating-ui-dashboard-cards-with--1775522622424-d7f51574.png"
       avatars={[
@@ -133,37 +128,6 @@ export default function LandingPage() {
     />
   </div>
 
-  <div id="portfolio" data-section="portfolio">
-      <ProductCardTwo
-      animationType="slide-up"
-      textboxLayout="default"
-      gridVariant="three-columns-all-equal-width"
-      useInvertedBackground={false}
-      products={[
-        {
-          id: "1",          brand: "Agency",          name: "Modern SaaS Platform",          price: "Featured",          rating: 5,
-          reviewCount: "100+",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/sleek-web-design-mockup-on-a-macbook-pro-1775522623853-bed6b380.png?_wi=3"},
-        {
-          id: "2",          brand: "Tech",          name: "Creative Portfolio",          price: "Featured",          rating: 5,
-          reviewCount: "100+",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/mobile-app-ui-design-showcase-on-high-en-1775522624551-9b1ad044.png?_wi=3"},
-        {
-          id: "3",          brand: "Commerce",          name: "Global Retail Store",          price: "Featured",          rating: 5,
-          reviewCount: "100+",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/e-commerce-platform-ui-design-on-desktop-1775522621821-8dcc8aa4.png?_wi=3"},
-        {
-          id: "4",          brand: "Finance",          name: "Fintech UI Design",          price: "Featured",          rating: 5,
-          reviewCount: "100+",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/sleek-web-design-mockup-on-a-macbook-pro-1775522623853-bed6b380.png?_wi=4"},
-        {
-          id: "5",          brand: "Startup",          name: "Mobile First App",          price: "Featured",          rating: 5,
-          reviewCount: "100+",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/mobile-app-ui-design-showcase-on-high-en-1775522624551-9b1ad044.png?_wi=4"},
-        {
-          id: "6",          brand: "Design",          name: "Luxury Architecture Site",          price: "Featured",          rating: 5,
-          reviewCount: "100+",          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/e-commerce-platform-ui-design-on-desktop-1775522621821-8dcc8aa4.png?_wi=4"},
-      ]}
-      title="Our Work"
-      description="Explore some of our recent high-end projects."
-    />
-  </div>
-
   <div id="cta" data-section="cta">
       <ContactCTA
       useInvertedBackground={false}
@@ -204,8 +168,6 @@ export default function LandingPage() {
               label: "About",              href: "#about"},
             {
               label: "Services",              href: "#services"},
-            {
-              label: "Work",              href: "#portfolio"},
           ],
         },
         {
