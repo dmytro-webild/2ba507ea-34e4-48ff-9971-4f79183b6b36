@@ -44,40 +44,13 @@ export default function LandingPage() {
       <HeroOverlayTestimonial
       title="We build websites that get you clients."
       description="Modern websites. Better Design. More customers."
-      testimonials={[
-        {
-          name: "Sarah J.",          handle: "@sarah_j",          testimonial: "CreativeClick doubled our online lead volume in just two months. Unmatched design.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522639332-b0615879.png"},
-        {
-          name: "Mark D.",          handle: "@mark_d",          testimonial: "The best design agency I've worked with. Professional, fast, and results-driven.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522648204-4725d8a2.png"},
-        {
-          name: "Elena R.",          handle: "@elena_r",          testimonial: "Finally, an agency that understands conversion as well as they understand aesthetics.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522656387-c4345a19.png"},
-        {
-          name: "Thomas K.",          handle: "@thomas_k",          testimonial: "The website they built for us looks incredibly modern and performs even better.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522664031-d4203190.png"},
-        {
-          name: "Laura B.",          handle: "@laura_b",          testimonial: "Simply top-notch work. Every pixel feels intentional and high-end.",          rating: 5,
-          imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522672512-5ff32bdb.png"},
-      ]}
+      testimonials={[]}
       buttons={[
         {
           text: "Start your project",          href: "#contact"},
       ]}
       imageSrc="https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/modern-floating-ui-dashboard-cards-with--1775522622424-d7f51574.png"
-      avatars={[
-        {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522639332-b0615879.png",          alt: "Sarah J."},
-        {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522648204-4725d8a2.png",          alt: "Mark D."},
-        {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522656387-c4345a19.png",          alt: "Elena R."},
-        {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522664031-d4203190.png",          alt: "Thomas K."},
-        {
-          src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522672512-5ff32bdb.png",          alt: "Laura B."},
-      ]}
+      avatars={[]}
       avatarText="Trusted by 100+ growing brands"
       titleClassName="text-white"
       descriptionClassName="text-white"
@@ -125,22 +98,6 @@ export default function LandingPage() {
       showStepNumbers={true}
       title="Our Services"
       description="Transforming your digital presence with high-impact design and development."
-    />
-  </div>
-
-  <div id="cta" data-section="cta">
-      <ContactCTA
-      useInvertedBackground={false}
-      background={{ variant: "sparkles-gradient" }}
-      tag="Get Started"
-      title="Ready for more customers?"
-      description="We’ll show you for free how your new website could look."
-      buttons={[
-        {
-          text: "Get a free preview",          href: "#contact"},
-        {
-          text: "Contact us",          href: "#contact"},
-      ]}
     />
   </div>
 
