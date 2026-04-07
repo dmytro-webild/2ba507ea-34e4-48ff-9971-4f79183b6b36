@@ -46,7 +46,7 @@ export default function LandingPage() {
   <div id="hero" data-section="hero">
       <HeroOverlayTestimonial
       title="We build websites that get you clients."
-      description="Modern websites. Better design. More customers."
+      description="Modern websites. Better Design. More customers."
       testimonials={[
         {
           name: "Sarah J.",          handle: "@sarah_j",          testimonial: "CreativeClick doubled our online lead volume in just two months. Unmatched design.",          rating: 5,
@@ -84,6 +84,8 @@ export default function LandingPage() {
           src: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522672512-5ff32bdb.png",          alt: "Laura B."},
       ]}
       avatarText="Trusted by 100+ growing brands"
+      titleClassName="text-white"
+      descriptionClassName="text-white"
     />
   </div>
 
