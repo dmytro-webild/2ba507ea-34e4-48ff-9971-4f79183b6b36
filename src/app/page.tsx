@@ -39,7 +39,7 @@ export default function LandingPage() {
         {
           name: "Contact",          id: "#contact"},
       ]}
-      brandName="KreativKlick"
+      brandName="CreativeClick"
     />
   </div>
 
@@ -49,7 +49,7 @@ export default function LandingPage() {
       description="Modern websites. Better design. More customers."
       testimonials={[
         {
-          name: "Sarah J.",          handle: "@sarah_j",          testimonial: "KreativKlick doubled our online lead volume in just two months. Unmatched design.",          rating: 5,
+          name: "Sarah J.",          handle: "@sarah_j",          testimonial: "CreativeClick doubled our online lead volume in just two months. Unmatched design.",          rating: 5,
           imageSrc: "https://webuild-dev.s3.eu-north-1.amazonaws.com/users/user_3C0F5wnHcknqH5ajjmjeWcmN4JU/professional-portrait-high-quality-dark--1775522639332-b0615879.png"},
         {
           name: "Mark D.",          handle: "@mark_d",          testimonial: "The best design agency I've worked with. Professional, fast, and results-driven.",          rating: 5,
@@ -91,8 +91,8 @@ export default function LandingPage() {
       <SplitAbout
       textboxLayout="split"
       useInvertedBackground={false}
-      title="About KreativKlick"
-      description="We are KreativKlick – a modern web design agency focused on building websites that don’t just look good, but actually generate customers. We combine clean design, smart structure and conversion-focused thinking."
+      title="About CreativeClick"
+      description="We are CreativeClick – a modern web design agency focused on building websites that don’t just look good, but actually generate customers. We combine clean design, smart structure and conversion-focused thinking."
       bulletPoints={[
         {
           title: "Conversion Focused",          description: "Every element is designed to drive user action."},
@@ -183,7 +183,7 @@ export default function LandingPage() {
       useInvertedBackground={false}
       background={{ variant: "plain" }}
       tag="Let's talk"
-      title="Contact KreativKlick"
+      title="Contact CreativeClick"
       description="Phone: +49 175 2895869 | Email: p.kueffmann@icloud.com"
       buttons={[
         {
@@ -197,7 +197,7 @@ export default function LandingPage() {
       <FooterSimple
       columns={[
         {
-          title: "KreativKlick",          items: [
+          title: "CreativeClick",          items: [
             {
               label: "About",              href: "#about"},
             {
@@ -215,7 +215,7 @@ export default function LandingPage() {
           ],
         },
       ]}
-      bottomLeftText="© 2024 KreativKlick"
+      bottomLeftText="© 2024 CreativeClick"
       bottomRightText="All rights reserved"
     />
   </div>
