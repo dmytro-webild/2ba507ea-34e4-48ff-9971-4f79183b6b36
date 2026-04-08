@@ -9,7 +9,6 @@ import HeroOverlayTestimonial from '@/components/sections/hero/HeroOverlayTestim
 import NavbarStyleFullscreen from '@/components/navbar/NavbarStyleFullscreen/NavbarStyleFullscreen';
 import SplitAbout from '@/components/sections/about/SplitAbout';
 import TestimonialCardSixteen from '@/components/sections/testimonial/TestimonialCardSixteen';
-import { CheckCircle } from "lucide-react";
 
 export default function LandingPage() {
   return (
@@ -30,8 +29,6 @@ export default function LandingPage() {
       <NavbarStyleFullscreen
       navItems={[
         { name: "Home", id: "#hero" },
-        { name: "About", id: "#about" },
-        { name: "Services", id: "#services" },
         { name: "Testimonials", id: "#testimonials" },
         { name: "Contact", id: "#contact" },
       ]}
@@ -116,9 +113,7 @@ export default function LandingPage() {
       tag="Let's talk"
       title="Contact CreativeClick"
       description="Phone: +49 175 2895869 | Email: p.kueffmann@icloud.com"
-      buttons={[
-        { text: "Send Message", onClick: () => console.log('Sending...') },
-      ]}
+      buttons={[]}
     />
   </div>
 
