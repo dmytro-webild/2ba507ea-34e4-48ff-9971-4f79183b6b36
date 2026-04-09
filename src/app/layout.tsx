@@ -10,8 +10,8 @@ import { Lato } from "next/font/google";
 
 
 export const metadata: Metadata = {
-  title: 'KreativKlick | Premium Web Design Agency',
-  description: 'We build websites that get you clients. Modern, clean, and conversion-focused design agency.',
+  title: 'CreativeClick',
+  description: 'You need a fast and modern looking website, that actually gets you more customers? Simply contact us and we build you that website within two days.',
   openGraph: {
     "title": "KreativKlick | Premium Web Design Agency",
     "description": "Modern websites. Better design. More customers.",
